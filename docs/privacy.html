@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DryRead Privacy Policy</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+  :root {
+    color-scheme: light dark;
+    --font: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+    --bg: #ffffff;
+    --fg: #161616;
+    --muted: #525252;
+    --rule: #d6d6d6;
+    --code-bg: #f4f4f4;
+    --blue: #0f62fe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616;
+      --fg: #f4f4f4;
+      --muted: #a8a8a8;
+      --rule: #393939;
+      --code-bg: #262626;
+      --blue: #78a9ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .page { max-width: 820px; margin: 0 auto; padding: 32px 24px 56px; }
+  @media (min-width: 640px) { .page { padding: 48px 48px 64px; } }
+  @media (min-width: 1200px) { .page { padding: 64px 64px 80px; } }
+  .top { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; font-size: 14px; }
+  h1 { font-size: clamp(28px, 4vw, 38px); font-weight: 300; line-height: 1.18; margin: 0 0 12px; }
+  .standfirst { color: var(--muted); max-width: 64ch; margin: 0 0 40px; }
+  section { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  h2 { font-size: 16px; font-weight: 600; margin: 0 0 12px; }
+  p, li { max-width: 65ch; margin: 0 0 14px; }
+  code { font-family: var(--mono); font-size: 13px; background: var(--code-bg); padding: 1px 5px; }
+  a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="top">
+    <img src="assets/DryRead-master.svg" alt="DryRead" width="28" height="28">
+    <a href="index.html">Back to DryRead Open Beta</a>
+  </div>
+
+  <h1>DryRead privacy policy</h1>
+  <p class="standfirst">Last updated 17 December 2026. This policy applies to the DryRead macOS app and the DryRead open beta download and licence pages.</p>
+
+  <section>
+    <h2>Who we are</h2>
+    <p>DryRead is published by David Thomson Productions Limited (company number 12329411, registered in England and Wales).</p>
+    <p>Privacy questions and data requests: <a href="mailto:support.dryread@davidthomson.productions">support.dryread@davidthomson.productions</a>.</p>
+  </section>
+
+  <section>
+    <h2>What stays on your Mac</h2>
+    <p>Your screenplays, manuscripts, PDFs, notes, voice samples, rehearsal recordings, transcripts, and generated audio stay on your Mac. Built-in Pocket TTS synthesis and local Whisper transcription run completely offline on your computer.</p>
+    <p>Your writing or audio only leaves your Mac if you export or share a file yourself, or if you explicitly configure an external cloud AI or remote voice provider with your own account or API key.</p>
+  </section>
+
+  <section>
+    <h2>Bug reports, crash reports, and feedback</h2>
+    <p>Nothing is sent before you choose your reporting preference on first launch, and you can switch between Automatic, Review every report, or Off at any time in the Feedback window.</p>
+    <p>When you allow automatic or reviewed technical reports, or submit feedback, DryRead sends the report to PostHog EU (<code>eu.i.posthog.com</code>) with IP geolocation disabled (<code>$geoip_disable: true</code>). Automatic attachments never include your scripts, documents, file paths, exception messages, recordings, or voice files.</p>
+    <p>Reports include technical metadata (app version, build, macOS version, architecture, stripped stack frames, allowlisted API route templates, and UI mode), a random install identifier, and, when activated, a technical licence reference (masked key and Polar activation ID) so bugs can be associated with your beta licence key and build.</p>
+    <p>If you type feedback or add a note to a crash report, the text you write is sent as entered. Do not paste confidential script text into feedback messages.</p>
+  </section>
+
+  <section>
+    <h2>Licence keys and automatic updates</h2>
+    <p>When you claim or activate a licence key through Polar (<code>polar.sh</code>), DryRead contacts <code>api.polar.sh</code> to activate, validate, or deactivate your seat. Activation sends your licence key, a random install ID, macOS architecture, and your Mac hostname as the device label so you can tell your Macs apart in your Polar customer portal. Any name or email you enter on Polar is processed by Polar under Polar's privacy policy.</p>
+    <p>When automatic updates are enabled, DryRead checks <code>github.com/tomsenos/dryread-beta-releases</code> via Sparkle over HTTPS to fetch update metadata and signed release archives. You can turn automatic update checks off in Settings &gt; About.</p>
+  </section>
+
+  <section>
+    <h2>Lawful basis and retention (UK GDPR)</h2>
+    <p>We process licence activation data to perform our software licence contract with you, and feedback or crash diagnostics based on your chosen reporting preference and our legitimate interest in keeping DryRead reliable and secure.</p>
+    <p>We keep diagnostic reports in PostHog EU only for as long as needed to diagnose and fix issues (typically up to 12 months), and licence records while your licence remains active or as required by UK accounting and tax law.</p>
+  </section>
+
+  <section>
+    <h2>Your rights</h2>
+    <p>Under UK GDPR and equivalent privacy laws, you can ask to access, correct, or delete personal data linked to your licence key or feedback email by writing to <a href="mailto:support.dryread@davidthomson.productions">support.dryread@davidthomson.productions</a>.</p>
+    <p>If you are in the UK, you also have the right to complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
+  </section>
+
+  <footer>
+    David Thomson Productions Limited (Company No. 12329411).
+    <a href="legal.html">Beta licence agreement</a> | <a href="ai-marking.html">AI marking</a> | <a href="sources.html">LGPL sources</a>
+  </footer>
+</main>
+</body>
+</html>

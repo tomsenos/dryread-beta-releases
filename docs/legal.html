@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DryRead Beta Licence Agreement and Acceptable Use</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+  :root {
+    color-scheme: light dark;
+    --font: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+    --bg: #ffffff;
+    --fg: #161616;
+    --muted: #525252;
+    --rule: #d6d6d6;
+    --code-bg: #f4f4f4;
+    --blue: #0f62fe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616;
+      --fg: #f4f4f4;
+      --muted: #a8a8a8;
+      --rule: #393939;
+      --code-bg: #262626;
+      --blue: #78a9ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .page { max-width: 820px; margin: 0 auto; padding: 32px 24px 56px; }
+  @media (min-width: 640px) { .page { padding: 48px 48px 64px; } }
+  @media (min-width: 1200px) { .page { padding: 64px 64px 80px; } }
+  .top { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; font-size: 14px; }
+  h1 { font-size: clamp(28px, 4vw, 38px); font-weight: 300; line-height: 1.18; margin: 0 0 12px; }
+  .standfirst { color: var(--muted); max-width: 64ch; margin: 0 0 40px; }
+  section { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  h2 { font-size: 16px; font-weight: 600; margin: 0 0 12px; }
+  p, li { max-width: 65ch; margin: 0 0 14px; }
+  code { font-family: var(--mono); font-size: 13px; background: var(--code-bg); padding: 1px 5px; }
+  a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="top">
+    <img src="assets/DryRead-master.svg" alt="DryRead" width="28" height="28">
+    <a href="index.html">Back to DryRead Open Beta</a>
+  </div>
+
+  <h1>DryRead licence agreement</h1>
+  <p class="standfirst">Version 2026-12-17. Direct macOS and open beta edition. This matches the licence agreement shown inside DryRead.</p>
+
+  <section>
+    <h2>1. Who this agreement is with</h2>
+    <p>This agreement is between you and David Thomson Productions Limited (company number 12329411, registered in England and Wales), <a href="mailto:support.dryread@davidthomson.productions">support.dryread@davidthomson.productions</a> ("we"). It covers the DryRead app and its updates. DryRead is licensed, not sold.</p>
+  </section>
+
+  <section>
+    <h2>2. Licence</h2>
+    <p>We grant you a non-exclusive, non-transferable licence to use DryRead on Macs you own or control, on up to 3 Macs per licence key.</p>
+  </section>
+
+  <section>
+    <h2>3. Open-source components</h2>
+    <p>DryRead includes open-source software, listed in Settings &gt; About. Each component is licensed under its own licence, and nothing in this agreement limits your rights under those licences. DryRead uses libraries from the FFmpeg project under the LGPLv2.1, along with LAME and libsndfile under the LGPL. We do not own those libraries. You may modify those libraries, and reverse-engineer DryRead to the extent needed to debug such modifications. We provide their source code in Help &gt; Audio Tool Sources and at <a href="sources.html">sources.html</a>.</p>
+  </section>
+
+  <section>
+    <h2>4. Voices you import and Kyutai Pocket TTS terms</h2>
+    <p>DryRead bundles Kyutai's Pocket TTS speech model weights (<code>kyutai/pocket-tts</code>). In line with Kyutai's acceptable-use terms, you must comply with all applicable laws and you must not use DryRead for voice impersonation or voice cloning without the explicit and lawful consent of the person whose voice is being used.</p>
+    <p>Import or clone a voice only if it is your own, or if the speaker has given you explicit, lawful permission to create a synthetic copy for your use. You must not use DryRead to impersonate anyone, to generate misinformation, disinformation, or fraudulent audio, to mislead people about who is speaking, or to present generated audio as a genuine recording of a real person or event.</p>
+    <p>DryRead project folders may store assigned cast voice references in a <code>voices.drypack</code> container so your project keeps working across Macs. Do not share a project folder containing an imported real person's voice unless that speaker has also consented to sharing it.</p>
+  </section>
+
+  <section>
+    <h2>5. Acceptable use</h2>
+    <p>You must not use DryRead, Kyutai's Pocket TTS weights, or any other model it runs, to generate unlawful, harmful, libelous, abusive, harassing, discriminatory, hateful, or privacy-invasive content; to harm children; to promote violence or self-harm; to defraud or deceive; to infringe intellectual property, publicity, or privacy rights; or to evade the safety controls of a model or framework it uses. This includes Apple's Foundation Models framework, which is subject to Apple's acceptable use requirements.</p>
+    <p>If you add third-party music or sound effects to a Radio Play or share export, you are solely responsible for ensuring you have the rights to use and share that audio.</p>
+  </section>
+
+  <section>
+    <h2>6. AI-generated audio</h2>
+    <p>Speech produced by DryRead is generated by AI. DryRead adds a machine-readable marking to exported generated audio so it can be identified as AI-generated (<a href="ai-marking.html">marking details</a>). You must not remove or tamper with that marking. If you publish generated audio that resembles a real person in a professional context, you are responsible for disclosing that it is AI-generated, where the law requires it, including under Article 50(4) of the EU AI Act.</p>
+  </section>
+
+  <section>
+    <h2>7. Suggestions may be wrong</h2>
+    <p>Speaker suggestions and transcriptions are produced automatically and can be wrong. Check them before you rely on them.</p>
+  </section>
+
+  <section>
+    <h2>8. Third-party services and models</h2>
+    <p>If you connect DryRead to a local or cloud voice engine, or to Anthropic, OpenAI, Google, or a model you download, your use of that service or model is governed by your own agreement with its provider. That includes its fees, limits, and data practices. DryRead sends text to a provider only after you turn that option on. We do not receive your API keys or sign-in credentials. You must comply with any third-party terms that apply to your use of DryRead.</p>
+  </section>
+
+  <section>
+    <h2>9. Beta software and feedback</h2>
+    <p>If you are using a beta or pre-release build of DryRead, you acknowledge that it is still in development and may contain bugs, change without notice, or lose unsaved work. Keep your own backups of all scripts, manuscripts, recordings, and project files. Free beta keys and beta access are time-limited and may be changed or ended.</p>
+    <p>If you send us bug reports, feature requests, or other suggestions, you grant us a non-exclusive, perpetual, worldwide, royalty-free licence to use, modify, and include that feedback in DryRead and related products without obligation or compensation to you.</p>
+  </section>
+
+  <section>
+    <h2>10. Warranty and liability</h2>
+    <p>DryRead is provided as is, to the extent the law allows. Kyutai and other open-source model contributors disclaim all warranties and liability for your use of their models. Nothing in this agreement limits rights you have as a consumer that cannot be limited by contract, including your statutory rights where digital content is faulty, or liability for death, personal injury, fraud, or gross negligence. Subject to that, our total liability is limited to the amount you paid for DryRead (or £50 if you are using a free beta build, where a monetary cap is required by law).</p>
+  </section>
+
+  <section>
+    <h2>11. Law and courts</h2>
+    <p>This agreement is governed by the laws of England and Wales. If you are a consumer, you keep the protection of the mandatory laws of the country where you live, and you may bring proceedings in its courts.</p>
+  </section>
+
+  <section>
+    <h2>12. Contact</h2>
+    <p>Questions, complaints, or claims: <a href="mailto:support.dryread@davidthomson.productions">support.dryread@davidthomson.productions</a>.</p>
+  </section>
+
+  <footer>
+    David Thomson Productions Limited (Company No. 12329411).
+    <a href="privacy.html">Privacy policy</a> | <a href="ai-marking.html">AI marking</a> | <a href="sources.html">LGPL sources</a>
+  </footer>
+</main>
+</body>
+</html>
