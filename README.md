@@ -6,7 +6,7 @@
 
 **Write. Listen. Rewrite.**
 
-DryRead is a Mac app for screenwriters and novelists who want to hear their dialogue and prose out loud. Open a Fountain screenplay, PDF, or manuscript, give your cast realistic voices, and listen to it played back.
+DryRead is a Mac app for screenwriters and novelists who want to hear their dialogue and prose out loud. Open a Fountain screenplay, PDF, or manuscript, give your cast realistic voices, and listen to it played back. It works completely locally on your Mac. None of your work is sent to the cloud, and no AI subscription required.
 
 - **Cast your friends.** Add voices with 25 seconds of clean recording (and their explicit permission).
 - **Rehearse.** Play a part yourself against the rest of the cast.
